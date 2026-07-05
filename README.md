@@ -4,7 +4,7 @@
 
 ## デモ
 
-**公開URL**:
+**公開URL**: https://react-weather-app-kappa-neon.vercel.app/
 
 ![お天気アプリのスクリーンショット](./docs/screenshot.png)
 
@@ -69,7 +69,7 @@ TypeScript の型はコンパイル時に消えるため、**外部 API や loca
 - 数日分の天気予報表示（Open-Meteo の `daily` パラメータを利用）
 - ユニットテストの追加（Vitest / React Testing Library）
 - ローディング時のスケルトン UI
-- 日本語での都市名検索への対応
+- 日本語での都市名検索への対応：
   現状、Open-Meteo の Geocoding API は英語・ローマ字入力（例: "Tokyo"）には対応しているが、日本語入力（例: "東京"）ではヒットしにくい。
   日本語→英語の変換を挟むか、日本語に強い別の Geocoding サービスへの切り替え、または複数候補から選べる検索候補UIの追加を検討したい。
 
@@ -77,8 +77,8 @@ TypeScript の型はコンパイル時に消えるため、**外部 API や loca
 
 ```bash
 # リポジトリをクローン
-git clone https://github.com/（ユーザー名）/（リポジトリ名）.git
-cd （リポジトリ名）
+git clone https://github.com/maple-mind/react-weather-app.git
+cd react-weather-app
 
 # 依存関係をインストール
 npm install
